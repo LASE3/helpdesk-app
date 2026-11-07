@@ -5,6 +5,10 @@ import Question05 from "./questions/question05/Question05.jsx";
 import Question06 from "./questions/question06/Question06.jsx";
 import Question01 from "./questions/question01/Question01.jsx";
 import Question02 from "./questions/question02/Question02.jsx";
+import Question07 from "./questions/question07/Question07.jsx";
+import Question08 from "./questions/question08/Question08.jsx";
+import Question09 from "./questions/question09/Question09.jsx";
+import Question10 from "./questions/question10/Question10.jsx";
 const exercises = [
   {
     id: "01",
@@ -42,6 +46,33 @@ const exercises = [
     description: "Keep tickets, statistics and workloads consistent.",
     component: Question06,
   },
+  {
+    id: "07",
+    title: "Ticket Waiting Report",
+    description: "Filter and select tickets based on waiting time.",
+    component: Question07,
+  },
+  {
+    id: "08",
+    title: "Ticket Management & Notes",
+    description:
+      "Manage tickets, edit notes, search, filter and track statistics.",
+    component: Question08,
+  },
+  {
+    id: "09",
+    title: "Ticket Work Sessions",
+    description:
+      "Track ticket work sessions using timers, notes and session history.",
+    component: Question09,
+  },
+  {
+    id: "10",
+    title: "Team Ticket Assignment",
+    description:
+      "Assign tickets to employees while respecting capacity limits.",
+    component: Question10,
+  },
 ];
 export default function App() {
   const [selected, setSelected] = useState(null);
@@ -50,7 +81,7 @@ export default function App() {
   return (
     <div className="app-shell">
       <header className="topbar">
-        <button className="brand">Dashboard For 6 React Questions</button>
+        <button className="brand">Dashboard For 10 React Questions</button>
         <span>Ahmad AbuNijim</span>
       </header>
       <main className="main-container">
@@ -61,7 +92,7 @@ export default function App() {
                 ← All exercises
               </button>
               <span className="eyebrow">
-                QUESTION {selected} / {selected}
+                QUESTION {selected} / 10
               </span>
             </div>
             <Current />
@@ -72,7 +103,7 @@ export default function App() {
               <span className="eyebrow">REACT / PRACTICE</span>
               <h1>Choose an exercise</h1>
               <p>
-                Six independent React assignments in one project. Select a
+                Ten independent React assignments in one project. Select a
                 question to explore its output.
               </p>
             </section>
@@ -95,7 +126,7 @@ export default function App() {
         )}
       </main>
       <footer className="site-footer">
-        React Practice · Questions 01-02-03-04-05-06
+        React Practice · Questions 01-02-03-04-05-06-07-08-09-10
       </footer>
     </div>
   );

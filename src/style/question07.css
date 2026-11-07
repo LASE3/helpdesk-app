@@ -1,0 +1,169 @@
+.waiting-page {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 28px 18px 64px;
+    color: #15283f;
+    font-family: system-ui, sans-serif;
+}
+
+.waiting-page * {
+    box-sizing: border-box;
+}
+
+.waiting-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.waiting-toolbar h1 {
+    font-size: 1.1rem;
+    margin: 0;
+}
+
+.waiting-page button {
+    background: #0e827c;
+    color: white;
+    border: 0;
+    border-radius: 9px;
+    padding: 10px 16px;
+    font: inherit;
+    cursor: pointer;
+}
+
+.waiting-page button:hover {
+    background: #086b66;
+}
+
+.waiting-page button:focus-visible,
+.waiting-page select:focus-visible,
+.waiting-page textarea:focus-visible {
+    outline: 3px solid #68c7c2;
+    outline-offset: 2px;
+}
+
+.waiting-heading {
+    background: #13243c;
+    color: #fff;
+    border-bottom: 5px solid #0e827c;
+    padding: 28px;
+    border-radius: 14px;
+    margin-bottom: 18px;
+}
+
+.waiting-heading h2 {
+    margin: 5px 0 10px;
+    font-size: clamp(1.35rem, 3vw, 2rem);
+}
+
+.waiting-heading p {
+    margin: 0;
+    color: #d6e4f0;
+}
+
+.waiting-eyebrow {
+    font-size: .8rem;
+    letter-spacing: .05em;
+}
+
+.waiting-panel {
+    background: #fff;
+    border: 1px solid #e1e8ef;
+    border-radius: 14px;
+    padding: 24px;
+    margin: 18px 0;
+    box-shadow: 0 8px 24px #13243c0b;
+}
+
+.waiting-panel label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.waiting-panel select,
+.waiting-panel textarea {
+    width: 100%;
+    border: 1px solid #bfcbd6;
+    border-radius: 9px;
+    padding: 11px;
+    font: inherit;
+    background: #fff;
+    color: #15283f;
+}
+
+.waiting-total {
+    padding: 14px;
+    background: #eaf6f5;
+    border-radius: 9px;
+}
+
+.waiting-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.waiting-ticket {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-bottom: 1px solid #e8edf2;
+    padding: 14px 0;
+}
+
+.waiting-ticket>div {
+    display: grid;
+    gap: 4px;
+}
+
+.waiting-ticket span {
+    color: #596b7e;
+}
+
+.waiting-selected {
+    margin-bottom: 0;
+}
+
+.waiting-empty {
+    padding: 22px;
+    text-align: center;
+    background: #fff4ec;
+    border-radius: 8px;
+}
+
+.waiting-note-heading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.waiting-note-heading label {
+    margin: 0;
+}
+
+.waiting-preview {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    background: #f2f6f9;
+    border-radius: 8px;
+    padding: 14px;
+}
+
+@media (max-width: 520px) {
+
+    .waiting-toolbar,
+    .waiting-note-heading {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .waiting-panel {
+        padding: 16px;
+    }
+}
